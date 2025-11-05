@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login & Signup Form</title>
+  <link href="./style.css" rel="stylesheet">
+</head>
+<body>
+
+  <div class="container">
+    <div class="tab-header">
+      <div data-tab="signin" class="active">Sign In</div>
+      <div data-tab="signup">Sign Up</div>
+    </div>
+
+    <div class="form-container">
+      <!-- Sign In Form -->
+      <form id="signin" class="active">
+        <div class="input-group">
+          <input type="text" placeholder="Email or Username" required />
+        </div>
+        <div class="input-group">
+          <input type="password" placeholder="Password" required />
+        </div>
+        <button type="submit">Sign In</button>
+        <div class="form-footer">
+          <p>Don't have an account? <a href="#" data-tab="signup">Sign Up</a></p>
+        </div>
+      </form>
+
+      <!-- Sign Up Form -->
+      <form id="signup">
+        <div class="input-group">
+          <input type="text" placeholder="Full Name" required />
+        </div>
+        <div class="input-group">
+          <input type="email" placeholder="Email" required />
+        </div>
+        <div class="input-group">
+          <input type="password" placeholder="Password" required />
+        </div>
+        <div class="input-group">
+          <input type="password" placeholder="Confirm Password" required />
+        </div>
+        <button type="submit">Create Account</button>
+        <div class="form-footer">
+          <p>Already have an account? <a href="#" data-tab="signin">Sign In</a></p>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="./main.js"></script>
+</body>
+</html>
